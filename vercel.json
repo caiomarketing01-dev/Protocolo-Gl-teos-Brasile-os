@@ -1,4 +1,8 @@
 {
+  "rewrites": [
+    { "source": "/oferta", "destination": "/index.html" },
+    { "source": "/sales-page", "destination": "/index.html" }
+  ],
   "headers": [
     {
       "source": "/assets/(.*)",
@@ -6,6 +10,10 @@
     },
     {
       "source": "/images/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000" }]
+    },
+    {
+      "source": "/q/(.*)\\.(webp|jpg|mp4)",
       "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000" }]
     }
   ]

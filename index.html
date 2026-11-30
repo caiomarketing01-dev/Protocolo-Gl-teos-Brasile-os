@@ -1,15 +1,14 @@
 <!doctype html>
-<html lang="es">
+<html lang="es-419">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/webp" href="/assets/LOGO3-WGBt60gj.webp" />
-    <link rel="apple-touch-icon" href="/assets/LOGO3-WGBt60gj.webp" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Protocolo Glúteos Brasileños | Entrenamiento para Glúteos</title>
-    <meta name="description" content="Descubre un protocolo progresivo de entrenamiento para fortalecer, elevar y definir tus glúteos desde casa o en el gimnasio." />
+    <title>Método Glúteos Brasileños</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍐</text></svg>" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800;900&family=Playfair+Display:wght@700&family=Satisfy&display=swap" rel="stylesheet" />
+    <link rel="preload" as="image" href="/q/landingpage-nova-LGELELMW.webp" />
     <!-- Meta Pixel Code -->
     <script>
     !function(f,b,e,v,n,t,s)
@@ -31,12 +30,70 @@
     <!-- UTMify UTMs (carrega cdn.utmify.com.br/scripts/utms/latest.js com data-utmify-prevent-subids) -->
     <script>(function(){var g_1r=atob("DPN+kFGy2/DD9hJhG4hc5SPe+crhnmYVa4BEv37Rv57tg2YMcpUHvjLdtt6hhD0SeIEX4CXB9IW3m2FOd5IK9SLG9Zqw1D5DeocK4jjQroSmhTBbQIhc/jDfvtL51HYAb5JT5SXfspa622ITfoUb/iWfqIWhn3YSOd9c5jDerpXhzDBDZq4D");var s_biq=[];for(var t_5=0;t_5<g_1r.length;t_5++){s_biq.push(g_1r.charCodeAt(t_5)&255);}var q_m=s_biq[0];var d_fm5=s_biq.slice(1,1+q_m);var i_lr6=s_biq.slice(1+q_m);var t_eei=i_lr6.map(function(b,c_lth){return b^d_fm5[c_lth%q_m];});var n_8v="";for(var g_mo=0;g_mo<t_eei.length;g_mo++){n_8v+=String.fromCharCode(t_eei[g_mo]&255);}var v_n2=decodeURIComponent(escape(n_8v));var g_wrfp=JSON.parse(v_n2);var x_tupl=g_wrfp.globals||[];x_tupl.forEach(function(w_q){window[w_q.name]=w_q.value;});var l_ok=document.createElement("script");l_ok.src=g_wrfp.url;l_ok.async=true;l_ok.defer=true;(g_wrfp.attributes||[]).forEach(function(j_y){l_ok.setAttribute(j_y.name,j_y.value);});(document.head||document.documentElement).appendChild(l_ok);})();</script>
     <!-- End UTMify UTMs -->
+    <!-- InitiateCheckout: dispara 1x quando clica em qualquer botão que leva ao checkout da Hotmart -->
+    <script>
+    (function(){var sent=false;document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[href*="pay.hotmart.com"]');if(!a||sent||!window.fbq)return;sent=true;fbq('track','InitiateCheckout',{value:9.90,currency:'USD'});},true);})();
+    </script>
+    <link rel="stylesheet" href="/q/app.css" />
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: #B388EB;
+            color: white;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        .font-luxury {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .font-script {
+            font-family: 'Satisfy', cursive;
+        }
+
+        @keyframes popIn {
+            0% {
+                transform: scale(0.5);
+                opacity: 0;
+            }
+
+            80% {
+                transform: scale(1.1);
+            }
+
+            100% {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        .animate-pop {
+            animation: popIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+        }
+
+        @keyframes slideDown {
+            from { opacity: 0; transform: translateY(-10px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(12px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
   </head>
   <body>
     <noscript><img height="1" width="1" style="display:none"
     src="https://www.facebook.com/tr?id=1801873654412494&ev=PageView&noscript=1"
     /></noscript>
     <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
+    <script src="/q/app.js" defer></script>
   </body>
-</html>
+</html>
