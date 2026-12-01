@@ -5,10 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Método Glúteos Brasileños</title>
     <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍐</text></svg>" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800;900&family=Playfair+Display:wght@700&family=Satisfy&display=swap" rel="stylesheet" />
-    <link rel="preload" as="image" href="/q/landingpage-nova-LGELELMW.webp" />
+    <link rel="preload" as="font" type="font/woff2" href="/q/f/montserrat.woff2" crossorigin />
+    <link rel="preconnect" href="https://connect.facebook.net" />
+    <link rel="dns-prefetch" href="https://cdn.utmify.com.br" />
     <!-- Meta Pixel Code -->
     <script>
     !function(f,b,e,v,n,t,s)
@@ -35,9 +34,10 @@
     (function(){var sent=false;document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[href*="pay.hotmart.com"]');if(!a||sent||!window.fbq)return;sent=true;fbq('track','InitiateCheckout',{value:9.90,currency:'USD'});},true);})();
     </script>
     <link rel="stylesheet" href="/q/app.css" />
+    <style>.pr .animate-\[fadeIn_0\.8s_ease-out\]{animation:none}</style>
     <style>
         body {
-            font-family: 'Montserrat', sans-serif;
+            font-family: 'Montserrat', 'Montserrat Fallback', sans-serif;
             background: #B388EB;
             color: white;
             overflow-x: hidden;
@@ -93,7 +93,17 @@
     <noscript><img height="1" width="1" style="display:none"
     src="https://www.facebook.com/tr?id=1801873654412494&ev=PageView&noscript=1"
     /></noscript>
-    <div id="root"></div>
+    <!-- Primeira tela já pronta no HTML (aparece antes do JavaScript). O React substitui ao carregar. -->
+    <div id="root"><div class="min-h-screen bg-gradient-to-br from-[#2D1B4D] via-[#701a53] to-[#f0629a] selection:bg-[#f0629a] selection:text-white pb-0"><div class="min-h-screen bg-white flex flex-col items-center px-4 pt-6 pb-10"><div class="w-full max-w-md animate-[fadeIn_0.8s_ease-out]"><h1 class="text-[22px] md:text-[28px] font-black text-center text-gray-900 leading-tight mb-4 uppercase">TRANSFORMA TU CUERPO EN APENAS 28 DIAS Y CON APENAS <span class="text-[#f0629a]">8 MINUTOS POR DÍA</span></h1><p class="text-center text-gray-600 text-sm md:text-base font-medium mb-5">¡Sin necesidad de gimnasio ni rellenos!</p><div class="text-center mb-3"><p class="text-gray-800 font-bold text-base md:text-lg leading-snug">¡Responde el test rápido y recibe ya tu entrenamiento personalizado!</p><p class="text-[#f0629a] font-black text-sm md:text-base mt-1 uppercase tracking-wider">¡TOCA EL BOTÓN DE ABAJO!</p><p class="text-2xl mt-1">👇🏽👇🏽👇🏽</p></div><button class="w-full py-5 bg-[#f0629a] hover:bg-pink-600 disabled:opacity-70 disabled:cursor-wait text-white font-black text-xl md:text-2xl rounded-full shadow-[0_0_25px_rgba(240,98,154,0.5)] transition-all hover:scale-105 active:scale-95 uppercase tracking-wide mb-4 animate-pulse">¡EMPEZAR AHORA!</button><div class="bg-pink-50 border border-pink-200 rounded-xl px-4 py-3 text-center"><p class="text-[#f0629a] text-sm font-bold">⚡ Atención: Solo un test gratuito por persona</p></div></div></div></div></div>
+    <script>
+    (function(){var h=document.documentElement,l=location,st=new URLSearchParams(l.search).get("step");
+    if(/^\/(oferta|sales-page)\/?$/i.test(l.pathname)||(st&&st!=="landing")){document.getElementById("root").innerHTML="";return;}
+    h.classList.add("pr");document.addEventListener("click",function(){setTimeout(function(){h.classList.remove("pr");},0);},{once:true,capture:true});})();
+    </script>
     <script src="/q/app.js" defer></script>
+    <!-- Depois que a página carrega, baixa em segundo plano as imagens das próximas etapas, para o quiz não travar -->
+    <script>
+    window.addEventListener('load',function(){setTimeout(function(){['LOGO3-ASOWQ52D.webp','coachapresentation-HICT3H4L.webp','coachapresentation1-XB2BZU4I.webp','18-29-SPOG6536.webp','30-39-PT4GJ6ZA.webp','40-50-Y5QRS7IW.webp','50plus-JTBHKAL7.webp','hero-4V6TRUWB.webp','app2-VJSG7TDG.webp','ba1-DNTUK7O3.webp','ba2-5Y2GF5W4.webp','ba3-4FOD7TJO.webp','ba4-G6HPWE4C.webp','ba5-FFB255JY.webp','ba6-4A7LFO67.webp','transformaciones-A7AVOPSF.jpg'].forEach(function(f){var i=new Image();i.decoding='async';i.src='/q/'+f;});},1200);});
+    </script>
   </body>
 </html>
