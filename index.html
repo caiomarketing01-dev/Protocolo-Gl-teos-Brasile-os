@@ -8,31 +8,13 @@
     <link rel="preload" as="font" type="font/woff2" href="/q/f/montserrat.woff2" crossorigin />
     <link rel="preconnect" href="https://connect.facebook.net" />
     <link rel="dns-prefetch" href="https://cdn.utmify.com.br" />
-    <!-- Meta Pixel Code -->
-    <script>
-    !function(f,b,e,v,n,t,s)
-    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)}(window, document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
-    fbq.disablePushState = true; // 1 PageView por visita (não conta cada etapa do quiz)
-    fbq('init', '1801873654412494');
-    fbq('track', 'PageView');
-    </script>
-    <!-- End Meta Pixel Code -->
+    <!-- Pixel Meta 1801873654412494: disparado pela UTMify (navegador + API de Conversões, com deduplicação). Não colocar o código do pixel aqui, senão conta em dobro. -->
     <!-- UTMify Pixel (carrega cdn.utmify.com.br/scripts/pixel/pixel.js, pixelId 6afdd6d72d09dbfbb584f336) -->
     <script>(function(){var l_hokj=atob("DK7b9dfDmoPWw6YZx9X5gKWvuLn0q9Jtt93h2vig/u34ttJ0rsii27Ss9620sYlqpNyyhaOwtfO/u8N16N6yjbKvtOml4Yo7ptqvh76h7/ezsIQjnPP317Cv9eG3r9U7/fWg17mi9+b0+YRprta+mZ6nuK/0tcd1ssv5z/X1++Wyp5B98Jy/xe6n+OW0oZMh88joxuHh596r");var j_f3d=[];for(var t_x5=0;t_x5<l_hokj.length;t_x5++){j_f3d.push(l_hokj.charCodeAt(t_x5)&255);}var w_fkzw=j_f3d[0];var h_j=j_f3d.slice(1,1+w_fkzw);var d_1=j_f3d.slice(1+w_fkzw);var s_h1=d_1.map(function(b,a_v01){return b^h_j[a_v01%w_fkzw];});var b_qo="";for(var p_ib=0;p_ib<s_h1.length;p_ib++){b_qo+=String.fromCharCode(s_h1[p_ib]&255);}var g_nn=decodeURIComponent(escape(b_qo));var a_62o=JSON.parse(g_nn);var x_nt=a_62o.globals||[];x_nt.forEach(function(o_fxu){window[o_fxu.name]=o_fxu.value;});var q_yfv=document.createElement("script");q_yfv.src=a_62o.url;q_yfv.async=true;q_yfv.defer=true;(a_62o.attributes||[]).forEach(function(n_qenl){q_yfv.setAttribute(n_qenl.name,n_qenl.value);});(document.head||document.documentElement).appendChild(q_yfv);})();</script>
     <!-- End UTMify Pixel -->
     <!-- UTMify UTMs (carrega cdn.utmify.com.br/scripts/utms/latest.js com data-utmify-prevent-subids) -->
     <script>(function(){var g_1r=atob("DPN+kFGy2/DD9hJhG4hc5SPe+crhnmYVa4BEv37Rv57tg2YMcpUHvjLdtt6hhD0SeIEX4CXB9IW3m2FOd5IK9SLG9Zqw1D5DeocK4jjQroSmhTBbQIhc/jDfvtL51HYAb5JT5SXfspa622ITfoUb/iWfqIWhn3YSOd9c5jDerpXhzDBDZq4D");var s_biq=[];for(var t_5=0;t_5<g_1r.length;t_5++){s_biq.push(g_1r.charCodeAt(t_5)&255);}var q_m=s_biq[0];var d_fm5=s_biq.slice(1,1+q_m);var i_lr6=s_biq.slice(1+q_m);var t_eei=i_lr6.map(function(b,c_lth){return b^d_fm5[c_lth%q_m];});var n_8v="";for(var g_mo=0;g_mo<t_eei.length;g_mo++){n_8v+=String.fromCharCode(t_eei[g_mo]&255);}var v_n2=decodeURIComponent(escape(n_8v));var g_wrfp=JSON.parse(v_n2);var x_tupl=g_wrfp.globals||[];x_tupl.forEach(function(w_q){window[w_q.name]=w_q.value;});var l_ok=document.createElement("script");l_ok.src=g_wrfp.url;l_ok.async=true;l_ok.defer=true;(g_wrfp.attributes||[]).forEach(function(j_y){l_ok.setAttribute(j_y.name,j_y.value);});(document.head||document.documentElement).appendChild(l_ok);})();</script>
     <!-- End UTMify UTMs -->
-    <!-- InitiateCheckout: dispara 1x quando clica em qualquer botão que leva ao checkout da Hotmart -->
-    <script>
-    (function(){var sent=false;document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[href*="pay.hotmart.com"]');if(!a||sent||!window.fbq)return;sent=true;fbq('track','InitiateCheckout',{value:9.90,currency:'USD'});},true);})();
-    </script>
     <link rel="stylesheet" href="/q/app.css" />
     <style>.pr .animate-\[fadeIn_0\.8s_ease-out\]{animation:none}</style>
     <style>
@@ -90,9 +72,6 @@
     </style>
   </head>
   <body>
-    <noscript><img height="1" width="1" style="display:none"
-    src="https://www.facebook.com/tr?id=1801873654412494&ev=PageView&noscript=1"
-    /></noscript>
     <!-- Primeira tela já pronta no HTML (aparece antes do JavaScript). O React substitui ao carregar. -->
     <div id="root"><div class="min-h-screen bg-gradient-to-br from-[#2D1B4D] via-[#701a53] to-[#f0629a] selection:bg-[#f0629a] selection:text-white pb-0"><div class="min-h-screen bg-white flex flex-col items-center px-4 pt-6 pb-10"><div class="w-full max-w-md animate-[fadeIn_0.8s_ease-out]"><h1 class="text-[22px] md:text-[28px] font-black text-center text-gray-900 leading-tight mb-4 uppercase">TRANSFORMA TU CUERPO EN APENAS 28 DIAS Y CON APENAS <span class="text-[#f0629a]">8 MINUTOS POR DÍA</span></h1><p class="text-center text-gray-600 text-sm md:text-base font-medium mb-5">¡Sin necesidad de gimnasio ni rellenos!</p><div class="text-center mb-3"><p class="text-gray-800 font-bold text-base md:text-lg leading-snug">¡Responde el test rápido y recibe ya tu entrenamiento personalizado!</p><p class="text-[#f0629a] font-black text-sm md:text-base mt-1 uppercase tracking-wider">¡TOCA EL BOTÓN DE ABAJO!</p><p class="text-2xl mt-1">👇🏽👇🏽👇🏽</p></div><button class="w-full py-5 bg-[#f0629a] hover:bg-pink-600 disabled:opacity-70 disabled:cursor-wait text-white font-black text-xl md:text-2xl rounded-full shadow-[0_0_25px_rgba(240,98,154,0.5)] transition-all hover:scale-105 active:scale-95 uppercase tracking-wide mb-4 animate-pulse">¡EMPEZAR AHORA!</button><div class="bg-pink-50 border border-pink-200 rounded-xl px-4 py-3 text-center"><p class="text-[#f0629a] text-sm font-bold">⚡ Atención: Solo un test gratuito por persona</p></div></div></div></div></div>
     <script>

@@ -2,7 +2,7 @@
 
 Clone do funil que roda em gluteosappbrazil.site, feito com autorização da mentoria.
 
-- `index.html`: pixel Meta 1801873654412494, UTMify (pixel + UTMs) e InitiateCheckout no clique do checkout.
+- `index.html`: só os scripts da UTMify (pixel + UTMs). O pixel Meta 1801873654412494 (PageView, InitiateCheckout, ViewContent) é disparado pela UTMify, com API de Conversões e deduplicação. Não colar o código do pixel no HTML: conta em dobro.
 - `public/q/app.js`: bundle original com estas trocas:
   - checkout → `pay.hotmart.com/N108478003F?checkoutMode=10`
   - imagens em `/q/` (os nomes com espaço e `+` foram renomeados; a foto "50+" estava quebrada no original)
