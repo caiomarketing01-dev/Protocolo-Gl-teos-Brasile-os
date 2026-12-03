@@ -7,6 +7,7 @@ Clone do funil que roda em gluteosappbrazil.site, feito com autorização da men
   - checkout → `pay.hotmart.com/N108478003F?checkoutMode=10`
   - imagens em `/q/` (os nomes com espaço e `+` foram renomeados; a foto "50+" estava quebrada no original)
   - valor do bônus em US$ (o original mostrava R$)
+  - preços da oferta em "US$ 9,90" + "Se cobra en tu moneda local" (no checkout aparece em moeda local, ex.: ARS 18.959; "$9.90" confundia com peso)
   - removidos os 3 bônus (Truco Bumbum Granada, Lista Negra, Granitos); fica só o Soporte Directo
 - `public/q/app.css`: fontes locais (`quiz-clone/fonts.css`) + Tailwind compilado a partir das classes do bundle (o original usava o CDN do Tailwind, mais lento). Depois de editar o `app.js`, regere com:
   `npx tailwindcss -c quiz-clone/tailwind.config.cjs -i quiz-clone/input.css -o public/q/app.css --minify`
