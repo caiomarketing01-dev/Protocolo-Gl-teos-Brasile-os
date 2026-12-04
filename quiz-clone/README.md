@@ -4,7 +4,7 @@ Clone do funil que roda em gluteosappbrazil.site, feito com autorização da men
 
 - `index.html`: um script curto que cria os cookies `_fbp`/`_fbc` antes da UTMify (senão o PageView vai pela API de Conversões sem fbp) + os scripts da UTMify (pixel + UTMs). O pixel Meta 1801873654412494 (PageView, InitiateCheckout, ViewContent) é disparado pela UTMify, com API de Conversões e deduplicação. Não colar o código do pixel no HTML: conta em dobro.
 - `public/q/app.js`: bundle original com estas trocas:
-  - checkout → `pay.hotmart.com/N108478003F?checkoutMode=10`
+  - checkout → `pay.hotmart.com/N108478003F?off=h15lex81&checkoutMode=10`
   - imagens em `/q/` (os nomes com espaço e `+` foram renomeados; a foto "50+" estava quebrada no original)
   - valor do bônus em US$ (o original mostrava R$)
   - preços da oferta em "US$ 9,90" + "Se cobra en tu moneda local" (no checkout aparece em moeda local, ex.: ARS 18.959; "$9.90" confundia com peso)
